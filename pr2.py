@@ -17,6 +17,8 @@
 # nickname = "고미남"
 # print(nickname)
 
-original = "고경명"
-copy = original
-print(copy)
+# original = "고경명"
+# copy = original
+# print(copy)
+name = input()
+print(name)
