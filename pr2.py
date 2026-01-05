@@ -20,5 +20,9 @@
 # original = "고경명"
 # copy = original
 # print(copy)
+# name = input()
+# print(name)
 name = input()
+age = input()
 print(name)
+print(age)
