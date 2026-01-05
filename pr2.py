@@ -13,6 +13,10 @@
 # next_year = age + 1
 # print(next_year)
 
-nickname ="공미남"
-nickname = "고미남"
-print(nickname)
+# nickname ="공미남"
+# nickname = "고미남"
+# print(nickname)
+
+original = "고경명"
+copy = original
+print(copy)
