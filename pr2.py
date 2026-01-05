@@ -9,6 +9,10 @@
 # full = first +last
 # print(full)
 
-age = 26
-next_year = age + 1
-print(next_year)
+# age = 26
+# next_year = age + 1
+# print(next_year)
+
+nickname ="공미남"
+nickname = "고미남"
+print(nickname)
