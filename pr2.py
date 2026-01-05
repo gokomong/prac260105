@@ -22,7 +22,14 @@
 # print(copy)
 # name = input()
 # print(name)
-name = input()
-age = input()
-print(name)
-print(age)
+# name = input()
+# age = input()
+# print(name)
+# print(age)
+# members =[]
+# print(members)
+# members =["공욱재","고경명","공곡공"]
+# print(members)
+members =["공공공","겅렁랑","공망몽"]
+first = members[0]
+print(first)
